@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Sensitive data files
+Password Manager/data.json
+Snake game/data.txt
+.env
+# Exclude __pycache__ directories in specific project folders
+Rapid Quizz/__pycache__/
+Snake game/__pycache__/
+Password Manager/__pycache__/
+us_states game/__pycache__/
+
+# Other
+*.log
+.DS_Store
+.vscode/
